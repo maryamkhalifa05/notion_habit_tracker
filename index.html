@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Habit Graph Widget</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <main class="card" id="card">
+    <header class="top">
+      <div>
+        <div class="title" id="title">Habit</div>
+        <div class="subtitle">Last <span id="nDays">7</span> days</div>
+      </div>
+      <div class="pill" id="pill">●</div>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="label">Completion</div>
+        <div class="value" id="completion">0%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Streak</div>
+        <div class="value" id="streak">0</div>
+      </div>
+    </section>
+
+    <section class="chartWrap">
+      <canvas id="chart" height="140"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
